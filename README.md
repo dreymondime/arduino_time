@@ -1,4 +1,4 @@
-# draft-js-BasicHtmlEditor
+# loxlang
 Basic HTML editor using draft.js - html in, html out
 
 Proof of concept currently, not production ready! PR's welcome.
@@ -15,19 +15,19 @@ Inline tags: `<strong> <em> <u> <code> <del>`
 
 Currently this package is provided as a ES6 module only, just require from an ES6 module aware environment like Babel-compiled code.
 
-    $ npm install draft-js-basic-html-editor
+    $ npm install loxlang
 
 If you're using Webpack, you're probably excluding `node_modules` from your Babel loader, just add an exception
 
     {
-      test: /node_modules\/draft-js-basic-html-editor\//,
+      test: /node_modules\/loxlang\//,
       loaders: ["babel-loader"]
     }
 
 
 ### Demo
 
-http://dburrows.github.io/draft-js-basic-html-editor/example-dist/
+http://dburrows.github.io/loxlang/example-dist/
 
 #### Development
 
