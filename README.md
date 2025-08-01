@@ -1,4 +1,4 @@
-# loxlang
+# arduino_time
 Basic HTML editor using draft.js - html in, html out
 
 Proof of concept currently, not production ready! PR's welcome.
